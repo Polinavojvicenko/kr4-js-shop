@@ -95,3 +95,13 @@ function updateCartPage() {
     total.textContent = `Сумма: ${sum === 0 ? '0 ₽ (все собаки бесплатны)' : sum + ' ₽'}`;
   }
 }
+function initProductPage() {
+  const btn = document.querySelector('#add-to-cart-btn');
+  if (!btn) return;
+
+  btn.addEventListener('click', () => {
+    addToCart(1); // id Мило
+    btn.textContent = 'Добавлено ✓';
+    btn.disabled = true;
+  });
+}
