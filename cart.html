@@ -1,1 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Корзина приюта «Верный друг».">
+  <title>Корзина — Верный друг</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
 
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">Верный друг</a>
+
+      <details class="site-nav__details">
+        <summary class="site-nav__summary">
+          <span class="nav-toggle">Меню</span>
+        </summary>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a href="index.html" class="site-nav__link">Главная</a></li>
+            <li><a href="catalog.html" class="site-nav__link">Собаки</a></li>
+            <li><a href="product.html" class="site-nav__link">Карточка</a></li>
+            <li><a href="cart.html" class="site-nav__link site-nav__link--active">Корзина <span id="cart-count"></span></a></li>
+            <li><a href="order.html" class="site-nav__link">Заявка</a></li>
+            <li><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+            <li><a href="index.html#popular" class="site-nav__link">Часто просматриваемые</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / <span>Корзина</span>
+      </nav>
+
+      <h1 class="section__title">Корзина</h1>
+
+      <div id="cart-items" class="product-grid"></div>
+
+      <p id="cart-total" class="cart-total"></p>
+
+      <p><a class="button button--secondary" href="catalog.html">Вернуться в каталог</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Приют «Верный друг» — учебный проект</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#" aria-label="Наверх">↑</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
