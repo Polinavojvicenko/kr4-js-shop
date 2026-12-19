@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Приют «Верный друг» — раздача собак в добрые руки.">
+  <title>Верный друг — собаки ищут дом</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">Верный друг</a>
+
+      <details class="site-nav__details">
+        <summary class="site-nav__summary">
+          <span class="nav-toggle">Меню</span>
+        </summary>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a href="index.html" class="site-nav__link site-nav__link--active">Главная</a></li>
+            <li><a href="catalog.html" class="site-nav__link">Собаки</a></li>
+            <li><a href="product.html" class="site-nav__link">Карточка</a></li>
+            <li><a href="order.html" class="site-nav__link">Заявка</a></li>
+            <li><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+            <li><a href="#popular" class="site-nav__link">Часто просматриваемые</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">Подари собаке дом</h1>
+          <p class="hero__text">Приют «Верный друг»: все псы привиты, стерилизованы и ждут любящих хозяев.</p>
+          <div class="hero__actions">
+            <a class="button" href="catalog.html">Посмотреть собак</a>
+            <a class="button button--secondary" href="#support">Поддержать приют</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="popular">
+      <div class="container">
+        <h2 class="section__title">Часто просматриваемые</h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <span class="product-card__badge product-card__badge--hit">Очень ласковый</span>
+            <img
+              class="product-card__image"
+              src="images/dog-1.jpg"
+              srcset="images/dog-1.jpg 1x"
+              sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+              alt="Пёс Мило — метис, 2 года"
+              width="800"
+              height="600"
+              loading="lazy">
+            <div class="product-card__content">
+              <h3 class="product-card__title">Мило</h3>
+              <p class="product-card__description">Метис, 2 года. Ласковый, любит детей.</p>
+              <p class="product-card__price">Бесплатно</p>
+              <a class="button product-card__button" href="product.html">Подробнее</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-card__badge product-card__badge--new">Один в семье</span>
+            <img
+              class="product-card__image"
+              src="images/dog-2.jpg"
+              srcset="images/dog-2.jpg 1x"
+              sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+              alt="Собака Луна — хаски, 3 года"
+              width="800"
+              height="600"
+              loading="lazy">
+            <div class="product-card__content">
+              <h3 class="product-card__title">Луна</h3>
+              <p class="product-card__description">Хаски, 3 года. Активная, нужен двор.</p>
+              <p class="product-card__price">Бесплатно</p>
+              <a class="button product-card__button" href="order.html">Забрать</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-card__badge">Срочно ищет дом</span>
+            <img
+              class="product-card__image"
+              src="images/dog-3.jpg"
+              srcset="images/dog-3.jpg 1x"
+              sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+              alt="Пёс Рекс — овчарка, 5 лет"
+              width="800"
+              height="600"
+              loading="lazy">
+            <div class="product-card__content">
+              <h3 class="product-card__title">Рекс</h3>
+              <p class="product-card__description">Овчарка, 5 лет. Спокойный, приучен к поводку.</p>
+              <p class="product-card__price">Бесплатно</p>
+              <a class="button product-card__button" href="order.html">Забрать</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="advantages">
+      <div class="container">
+        <h2 class="section__title">Почему у нас</h2>
+        <ul class="advantages__list">
+          <li class="advantages__item">
+            <h3 class="advantages__title">Все привиты</h3>
+            <p class="advantages__text">Вакцинация и стерилизация проведены.</p>
+          </li>
+          <li class="advantages__item">
+            <h3 class="advantages__title">Помощь после переезда</h3>
+            <p class="advantages__text">Куратор остаётся на связи.</p>
+          </li>
+          <li class="advantages__item">
+            <h3 class="advantages__title">Бесплатно</h3>
+            <p class="advantages__text">Мы не берём деньги за собаку.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <h2 class="section__title">Денежная поддержка приюта</h2>
+        <p>Приют существует на пожертвования. Любая сумма помогает кормить и лечить собак.</p>
+        <aside class="contact-box">
+          <p><strong>Перевод по СБП:</strong> +7 900 000-00-00</p>
+          <p><strong>Карта:</strong> 2200 0000 0000 0000</p>
+          <p><strong>Получатель:</strong> АНО «Верный друг»</p>
+          <p><strong>Назначение платежа:</strong> «Благотворительное пожертвование»</p>
+        </aside>
+        <button type="button" class="button" id="open-support-dialog">Как помочь?</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container site-footer__inner">
+      <p>Приют «Верный друг» — учебный проект</p>
+    </div>
+  </footer>
+
+  <dialog class="order-dialog" id="support-dialog">
+    <h2>Поддержать приют</h2>
+    <p>Переведите любую сумму по реквизитам выше и напишите нам на <a href="mailto:hello@verniy-drug.ru">hello@verniy-drug.ru</a>, чтобы мы могли прислать отчёт.</p>
+    <button type="button" class="button button--secondary" id="close-support-dialog">Закрыть</button>
+  </dialog>
+
+  <a class="to-top" href="#" aria-label="Наверх">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

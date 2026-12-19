@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакты приюта «Верный друг».">
+  <title>Контакты — Верный друг</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">Верный друг</a>
+
+      <details class="site-nav__details">
+        <summary class="site-nav__summary">
+          <span class="nav-toggle">Меню</span>
+        </summary>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a href="index.html" class="site-nav__link">Главная</a></li>
+            <li><a href="catalog.html" class="site-nav__link">Собаки</a></li>
+            <li><a href="product.html" class="site-nav__link">Карточка</a></li>
+            <li><a href="order.html" class="site-nav__link">Заявка</a></li>
+            <li><a href="contacts.html" class="site-nav__link site-nav__link--active">Контакты</a></li>
+            <li><a href="index.html#popular" class="site-nav__link">Часто просматриваемые</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / <span>Контакты</span>
+      </nav>
+
+      <h1 class="section__title">Контакты</h1>
+
+      <section class="contact-box">
+        <h2>Связаться с нами</h2>
+        <p>E-mail: <a href="mailto:hello@verniy-drug.ru">hello@verniy-drug.ru</a></p>
+        <p>Телефон: <a href="tel:+78001234567">+7 800 123-45-67</a></p>
+        <p>Адрес: г. Москва, ул. Лесная, д. 7</p>
+        <p><a class="button" href="order.html">Оставить заявку</a></p>
+        <p><a class="button button--secondary" href="index.html#support">Поддержать приют</a></p>
+      </section>
+
+      <section>
+        <h2>Обратная связь</h2>
+        <form class="order-form" id="order-form" action="#" method="post">
+          <div class="order-form__field">
+            <label class="order-form__label" for="contact-name">Имя *</label>
+            <input class="order-form__input" id="contact-name" name="name" type="text" required>
+          </div>
+          <div class="order-form__field">
+            <label class="order-form__label" for="contact-email">E-mail *</label>
+            <input class="order-form__input" id="contact-email" name="email" type="email" required>
+          </div>
+          <div class="order-form__field">
+            <label class="order-form__label" for="contact-message">Сообщение *</label>
+            <textarea class="order-form__textarea" id="contact-message" name="message" rows="4" required></textarea>
+          </div>
+          <label class="order-form__checkbox" for="contact-agreement">
+            <input id="contact-agreement" name="agreement" type="checkbox" required>
+            Согласен на обработку данных *
+          </label>
+          <p class="form-message" id="form-message" hidden>Сообщение отправлено.</p>
+          <div class="order-form__actions">
+            <button class="button" type="submit">Отправить</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Приют «Верный друг» — учебный проект</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#" aria-label="Наверх">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

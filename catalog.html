@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог собак приюта «Верный друг».">
+  <title>Собаки — Верный друг</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">Верный друг</a>
+
+      <details class="site-nav__details">
+        <summary class="site-nav__summary">
+          <span class="nav-toggle">Меню</span>
+        </summary>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a href="index.html" class="site-nav__link">Главная</a></li>
+            <li><a href="catalog.html" class="site-nav__link site-nav__link--active">Собаки</a></li>
+            <li><a href="product.html" class="site-nav__link">Карточка</a></li>
+            <li><a href="order.html" class="site-nav__link">Заявка</a></li>
+            <li><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+            <li><a href="index.html#popular" class="site-nav__link">Часто просматриваемые</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / <span>Собаки</span>
+      </nav>
+      <h1 class="section__title">Собаки, которые ищут дом</h1>
+
+      <div class="catalog-layout">
+        <aside class="filters" aria-label="Фильтры каталога">
+          <h2 class="filters__title">Фильтры</h2>
+          <div class="filters__group">
+            <label class="filters__label" for="filter-breed">Порода</label>
+            <select id="filter-breed" class="order-form__select">
+              <option value="all">Любая</option>
+              <option value="metis">Метис</option>
+              <option value="husky">Хаски</option>
+              <option value="shepherd">Овчарка</option>
+            </select>
+          </div>
+          <button type="button" class="button" id="apply-filter">Применить</button>
+        </aside>
+
+        <section aria-label="Список собак">
+          <div class="product-grid">
+            <article class="product-card" data-breed="metis">
+              <span class="product-card__badge product-card__badge--hit">Очень ласковый</span>
+              <img
+                class="product-card__image"
+                src="images/dog-1.jpg"
+                srcset="images/dog-1.jpg 1x"
+                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                alt="Пёс Мило — метис, 2 года"
+                width="800"
+                height="600"
+                loading="lazy">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Мило</h3>
+                <p class="product-card__description">Метис, 2 года.</p>
+                <p class="product-card__price">Бесплатно</p>
+                <a class="button product-card__button" href="product.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="product-card" data-breed="husky">
+              <span class="product-card__badge product-card__badge--new">Один в семье</span>
+              <img
+                class="product-card__image"
+                src="images/dog-2.jpg"
+                srcset="images/dog-2.jpg 1x"
+                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                alt="Собака Луна — хаски, 3 года"
+                width="800"
+                height="600"
+                loading="lazy">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Луна</h3>
+                <p class="product-card__description">Хаски, 3 года.</p>
+                <p class="product-card__price">Бесплатно</p>
+                <a class="button product-card__button" href="order.html">Забрать</a>
+              </div>
+            </article>
+
+            <article class="product-card" data-breed="shepherd">
+              <span class="product-card__badge">Срочно ищет дом</span>
+              <img
+                class="product-card__image"
+                src="images/dog-3.jpg"
+                srcset="images/dog-3.jpg 1x"
+                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                alt="Пёс Рекс — овчарка, 5 лет"
+                width="800"
+                height="600"
+                loading="lazy">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Рекс</h3>
+                <p class="product-card__description">Овчарка, 5 лет.</p>
+                <p class="product-card__price">Бесплатно</p>
+                <a class="button product-card__button" href="order.html">Забрать</a>
+              </div>
+            </article>
+
+            <article class="product-card" data-breed="metis">
+              <span class="product-card__badge">Срочно ищет дом</span>
+              <img
+                class="product-card__image"
+                src="images/dog-4.jpg"
+                srcset="images/dog-4.jpg 1x"
+                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                alt="Собака Белла — метис, 4 года"
+                width="800"
+                height="600"
+                loading="lazy">
+              <div class="product-card__content">
+                <h3 class="product-card__title">Белла</h3>
+                <p class="product-card__description">Метис, 4 года.</p>
+                <p class="product-card__price">Бесплатно</p>
+                <a class="button product-card__button" href="order.html">Забрать</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Приют «Верный друг» — учебный проект</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#" aria-label="Наверх">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

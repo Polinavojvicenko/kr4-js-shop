@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Пёс Мило из приюта «Верный друг»: характер, здоровье, условия переезда.">
+  <title>Мило — Верный друг</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html">Верный друг</a>
+
+      <details class="site-nav__details">
+        <summary class="site-nav__summary">
+          <span class="nav-toggle">Меню</span>
+        </summary>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <ul class="site-nav__list">
+            <li><a href="index.html" class="site-nav__link">Главная</a></li>
+            <li><a href="catalog.html" class="site-nav__link">Собаки</a></li>
+            <li><a href="product.html" class="site-nav__link site-nav__link--active">Карточка</a></li>
+            <li><a href="order.html" class="site-nav__link">Заявка</a></li>
+            <li><a href="contacts.html" class="site-nav__link">Контакты</a></li>
+            <li><a href="index.html#popular" class="site-nav__link">Часто просматриваемые</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a> / <a href="catalog.html">Собаки</a> / <span>Мило</span>
+      </nav>
+
+      <article class="product-card">
+        <span class="product-card__badge product-card__badge--hit">Очень ласковый</span>
+        <img
+          class="product-card__image"
+          src="images/dog-1.jpg"
+          srcset="images/dog-1.jpg 1x"
+          sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
+          alt="Пёс Мило — метис, 2 года"
+          width="800"
+          height="600"
+          loading="lazy">
+        <div class="product-card__content">
+          <h1 class="product-card__title">Мило</h1>
+          <p class="product-card__description">Метис, 2 года. Очень ласковый, любит детей и долгие прогулки. Приучен к поводку, знает базовые команды.</p>
+          <p class="product-card__price">Бесплатно</p>
+          <a class="button product-card__button" href="order.html">Оставить заявку</a>
+        </div>
+      </article>
+
+      <section class="section">
+        <div class="table-wrapper">
+          <table class="specs-table">
+            <caption class="specs-table__caption">Характеристики и здоровье</caption>
+            <thead>
+              <tr>
+                <th scope="col">Параметр</th>
+                <th scope="col">Значение</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Порода</td><td>Метис</td></tr>
+              <tr><td>Возраст</td><td>2 года</td></tr>
+              <tr><td>Размер</td><td>Средний (до 20 кг)</td></tr>
+              <tr><td>Прививки</td><td>Все сделаны</td></tr>
+              <tr><td>Стерилизация</td><td>Да</td></tr>
+              <tr><td>Отношение к детям</td><td>Отличное</td></tr>
+              <tr><td>Отношение к кошкам</td><td>Ладит</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="product-aside" aria-label="Дополнительная информация">
+        <h2>Условия переезда</h2>
+        <p>Мы передаём собаку бесплатно, но проверяем условия жизни. Куратор приюта помогает с адаптацией первые 2 месяца.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Приют «Верный друг» — учебный проект</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#" aria-label="Наверх">↑</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
