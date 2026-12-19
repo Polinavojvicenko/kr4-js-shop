@@ -24,6 +24,7 @@
             <li><a href="index.html" class="site-nav__link">Главная</a></li>
             <li><a href="catalog.html" class="site-nav__link site-nav__link--active">Собаки</a></li>
             <li><a href="product.html" class="site-nav__link">Карточка</a></li>
+            <li><a href="cart.html" class="site-nav__link">Корзина <span id="cart-count"></span></a></li>
             <li><a href="order.html" class="site-nav__link">Заявка</a></li>
             <li><a href="contacts.html" class="site-nav__link">Контакты</a></li>
             <li><a href="index.html#popular" class="site-nav__link">Часто просматриваемые</a></li>
@@ -43,95 +44,37 @@
       <div class="catalog-layout">
         <aside class="filters" aria-label="Фильтры каталога">
           <h2 class="filters__title">Фильтры</h2>
+
           <div class="filters__group">
-            <label class="filters__label" for="filter-breed">Порода</label>
-            <select id="filter-breed" class="order-form__select">
+            <label class="filters__label" for="search-input">Поиск</label>
+            <input class="order-form__input" type="search" id="search-input" name="search" placeholder="Имя собаки...">
+          </div>
+
+          <div class="filters__group">
+            <label class="filters__label" for="filter-category">Порода</label>
+            <select id="filter-category" class="order-form__select">
               <option value="all">Любая</option>
               <option value="metis">Метис</option>
               <option value="husky">Хаски</option>
               <option value="shepherd">Овчарка</option>
             </select>
           </div>
-          <button type="button" class="button" id="apply-filter">Применить</button>
+
+          <div class="filters__group">
+            <label class="filters__label" for="sort-select">Сортировка</label>
+            <select id="sort-select" class="order-form__select">
+              <option value="default">По умолчанию</option>
+              <option value="price-asc">Цена: по возрастанию</option>
+              <option value="price-desc">Цена: по убыванию</option>
+              <option value="title">По названию</option>
+            </select>
+          </div>
         </aside>
 
         <section aria-label="Список собак">
-          <div class="product-grid">
-            <article class="product-card" data-breed="metis">
-              <span class="product-card__badge product-card__badge--hit">Очень ласковый</span>
-              <img
-                class="product-card__image"
-                src="images/dog-1.jpg"
-                srcset="images/dog-1.jpg 1x"
-                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
-                alt="Пёс Мило — метис, 2 года"
-                width="800"
-                height="600"
-                loading="lazy">
-              <div class="product-card__content">
-                <h3 class="product-card__title">Мило</h3>
-                <p class="product-card__description">Метис, 2 года.</p>
-                <p class="product-card__price">Бесплатно</p>
-                <a class="button product-card__button" href="product.html">Подробнее</a>
-              </div>
-            </article>
-
-            <article class="product-card" data-breed="husky">
-              <span class="product-card__badge product-card__badge--new">Один в семье</span>
-              <img
-                class="product-card__image"
-                src="images/dog-2.jpg"
-                srcset="images/dog-2.jpg 1x"
-                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
-                alt="Собака Луна — хаски, 3 года"
-                width="800"
-                height="600"
-                loading="lazy">
-              <div class="product-card__content">
-                <h3 class="product-card__title">Луна</h3>
-                <p class="product-card__description">Хаски, 3 года.</p>
-                <p class="product-card__price">Бесплатно</p>
-                <a class="button product-card__button" href="order.html">Забрать</a>
-              </div>
-            </article>
-
-            <article class="product-card" data-breed="shepherd">
-              <span class="product-card__badge">Срочно ищет дом</span>
-              <img
-                class="product-card__image"
-                src="images/dog-3.jpg"
-                srcset="images/dog-3.jpg 1x"
-                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
-                alt="Пёс Рекс — овчарка, 5 лет"
-                width="800"
-                height="600"
-                loading="lazy">
-              <div class="product-card__content">
-                <h3 class="product-card__title">Рекс</h3>
-                <p class="product-card__description">Овчарка, 5 лет.</p>
-                <p class="product-card__price">Бесплатно</p>
-                <a class="button product-card__button" href="order.html">Забрать</a>
-              </div>
-            </article>
-
-            <article class="product-card" data-breed="metis">
-              <span class="product-card__badge">Срочно ищет дом</span>
-              <img
-                class="product-card__image"
-                src="images/dog-4.jpg"
-                srcset="images/dog-4.jpg 1x"
-                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
-                alt="Собака Белла — метис, 4 года"
-                width="800"
-                height="600"
-                loading="lazy">
-              <div class="product-card__content">
-                <h3 class="product-card__title">Белла</h3>
-                <p class="product-card__description">Метис, 4 года.</p>
-                <p class="product-card__price">Бесплатно</p>
-                <a class="button product-card__button" href="order.html">Забрать</a>
-              </div>
-            </article>
+          <p id="product-count" class="product-count"></p>
+          <div class="product-grid" id="product-grid">
+            <!-- Карточки генерируются через JavaScript -->
           </div>
         </section>
       </div>
@@ -146,6 +89,11 @@
 
   <a class="to-top" href="#" aria-label="Наверх">↑</a>
 
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
