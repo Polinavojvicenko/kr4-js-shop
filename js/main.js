@@ -6,7 +6,9 @@ document.addEventListener('DOMContentLoaded', () => {
   updateCartCount();
   updateCartPage();
   initProductPage();
+  initDesktopNav();
 });
+
 function initDesktopNav() {
   const details = document.querySelector('.site-nav__details');
   if (!details) return;
