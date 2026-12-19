@@ -72,8 +72,6 @@ function initCatalog() {
 
   if (!grid) return;
 
-  let currentList = [...products];
-
   function update() {
     const query = search ? search.value.trim().toLowerCase() : '';
     const cat = category ? category.value : 'all';
@@ -93,8 +91,6 @@ function initCatalog() {
       list = [...list].sort((a, b) => a.title.localeCompare(b.title));
     }
 
-    currentList = list;
-
     renderCatalog(list, grid);
 
     if (count) {
@@ -102,15 +98,17 @@ function initCatalog() {
     }
   }
 
-  if (search) {
-    search.addEventListener('input', update);
-  }
-  if (category) {
-    category.addEventListener('change', update);
-  }
-  if (sort) {
-    sort.addEventListener('change', update);
-  }
+  if (search) search.addEventListener('input', update);
+  if (category) category.addEventListener('change', update);
+  if (sort) sort.addEventListener('change', update);
 
   update();
+}
+
+function initPopular() {
+  const grid = document.querySelector('#popular-grid');
+  if (!grid) return;
+
+  const popular = products.slice(0, 3);
+  renderCatalog(popular, grid);
 }
