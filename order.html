@@ -24,6 +24,7 @@
             <li><a href="index.html" class="site-nav__link">Главная</a></li>
             <li><a href="catalog.html" class="site-nav__link">Собаки</a></li>
             <li><a href="product.html" class="site-nav__link">Карточка</a></li>
+            <li><a href="cart.html" class="site-nav__link">Корзина <span id="cart-count"></span></a></li>
             <li><a href="order.html" class="site-nav__link site-nav__link--active">Заявка</a></li>
             <li><a href="contacts.html" class="site-nav__link">Контакты</a></li>
             <li><a href="index.html#popular" class="site-nav__link">Часто просматриваемые</a></li>
@@ -37,7 +38,7 @@
     <div class="container">
       <h1 class="section__title">Заявка на собаку</h1>
 
-      <form class="order-form" id="order-form" action="#" method="post">
+      <form class="order-form" id="order-form" action="#" method="post" novalidate>
         <div class="order-form__field">
           <label class="order-form__label" for="order-name">Имя *</label>
           <input class="order-form__input" id="order-name" name="name" type="text" minlength="2" maxlength="50" autocomplete="name" required>
@@ -50,7 +51,7 @@
 
         <div class="order-form__field">
           <label class="order-form__label" for="order-phone">Телефон *</label>
-          <input class="order-form__input" id="order-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 900 000-00-00" pattern="\+7[0-9]{10}" autocomplete="tel" required>
+          <input class="order-form__input" id="order-phone" name="phone" type="tel" inputmode="tel" placeholder="+7 900 000-00-00" autocomplete="tel" required>
         </div>
 
         <div class="order-form__field">
@@ -74,7 +75,7 @@
           Согласен на обработку данных *
         </label>
 
-        <p class="form-message" id="form-message" hidden>Заявка отправлена.</p>
+        <p class="form-message" id="form-message" hidden></p>
 
         <div class="order-form__actions">
           <button class="button" type="submit">Отправить</button>
@@ -92,6 +93,11 @@
 
   <a class="to-top" href="#" aria-label="Наверх">↑</a>
 
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
