@@ -7,3 +7,11 @@ document.addEventListener('DOMContentLoaded', () => {
   updateCartPage();
   initProductPage();
 });
+function initDesktopNav() {
+  const details = document.querySelector('.site-nav__details');
+  if (!details) return;
+
+  if (window.matchMedia('(min-width: 768px)').matches) {
+    details.open = true;
+  }
+}
