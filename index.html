@@ -24,6 +24,7 @@
             <li><a href="index.html" class="site-nav__link site-nav__link--active">Главная</a></li>
             <li><a href="catalog.html" class="site-nav__link">Собаки</a></li>
             <li><a href="product.html" class="site-nav__link">Карточка</a></li>
+            <li><a href="cart.html" class="site-nav__link">Корзина <span id="cart-count"></span></a></li>
             <li><a href="order.html" class="site-nav__link">Заявка</a></li>
             <li><a href="contacts.html" class="site-nav__link">Контакты</a></li>
             <li><a href="#popular" class="site-nav__link">Часто просматриваемые</a></li>
@@ -50,63 +51,8 @@
     <section class="section" id="popular">
       <div class="container">
         <h2 class="section__title">Часто просматриваемые</h2>
-        <div class="product-grid">
-          <article class="product-card">
-            <span class="product-card__badge product-card__badge--hit">Очень ласковый</span>
-            <img
-              class="product-card__image"
-              src="images/dog-1.jpg"
-              srcset="images/dog-1.jpg 1x"
-              sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
-              alt="Пёс Мило — метис, 2 года"
-              width="800"
-              height="600"
-              loading="lazy">
-            <div class="product-card__content">
-              <h3 class="product-card__title">Мило</h3>
-              <p class="product-card__description">Метис, 2 года. Ласковый, любит детей.</p>
-              <p class="product-card__price">Бесплатно</p>
-              <a class="button product-card__button" href="product.html">Подробнее</a>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <span class="product-card__badge product-card__badge--new">Один в семье</span>
-            <img
-              class="product-card__image"
-              src="images/dog-2.jpg"
-              srcset="images/dog-2.jpg 1x"
-              sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
-              alt="Собака Луна — хаски, 3 года"
-              width="800"
-              height="600"
-              loading="lazy">
-            <div class="product-card__content">
-              <h3 class="product-card__title">Луна</h3>
-              <p class="product-card__description">Хаски, 3 года. Активная, нужен двор.</p>
-              <p class="product-card__price">Бесплатно</p>
-              <a class="button product-card__button" href="order.html">Забрать</a>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <span class="product-card__badge">Срочно ищет дом</span>
-            <img
-              class="product-card__image"
-              src="images/dog-3.jpg"
-              srcset="images/dog-3.jpg 1x"
-              sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
-              alt="Пёс Рекс — овчарка, 5 лет"
-              width="800"
-              height="600"
-              loading="lazy">
-            <div class="product-card__content">
-              <h3 class="product-card__title">Рекс</h3>
-              <p class="product-card__description">Овчарка, 5 лет. Спокойный, приучен к поводку.</p>
-              <p class="product-card__price">Бесплатно</p>
-              <a class="button product-card__button" href="order.html">Забрать</a>
-            </div>
-          </article>
+        <div class="product-grid" id="popular-grid">
+          <!-- Карточки генерируются через JS -->
         </div>
       </div>
     </section>
@@ -160,6 +106,11 @@
 
   <a class="to-top" href="#" aria-label="Наверх">↑</a>
 
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/validation.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
